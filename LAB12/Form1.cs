@@ -7,7 +7,7 @@ namespace LAB12
 {
     public partial class Form1 : Form
     {
-        private BindingList<Contact> contacts;
+        private BindingList<Contact> contacts;               
         private BindingSource bindingSource;
         private DataGridView dataGridViewContacts;
         private Label labelStatus;
